@@ -4,9 +4,9 @@ Para este proyecto es importante ubicar algunos elementos de tu equipo de cómpu
 * Para el caso de Windows, debes ubicar donde se encuentra tu entorno de sistema (CMD) o la aplicación PowerShell
 * Para el caso de MacOS y Linux, debes ubicar donde se encuentra tu aplicación de terminal.
 
-Se empleará como entorno de visualización, un servicio gratuito en línea llamado **WIA**. Para ello es importante que siga los pasos descritos en el siguiente enlace: https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266
+Se empleará como entorno de visualización, un servicio gratuito en línea llamado **WIA**. Para ello es importante que siga los pasos descritos en el siguiente enlace: [WIA configuración](https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266)
 
-El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: https://www.python.org/
+El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: [Python](https://www.python.org/)
 
 ![python](https://user-images.githubusercontent.com/49214324/108281317-23aaa480-7145-11eb-9ded-44c512a703f1.jpg)
 
@@ -32,6 +32,6 @@ wia.Event.publish(name="hello-wia", data=45)
 ``` 
 Puedes revisar los siguientes códigos para mayor referencia:
 
-https://github.com/etorresr/IoT_Python/blob/main/wia_event.py
+[wia_event](https://github.com/etorresr/IoT_Python/blob/main/wia_event.py)
 
-https://github.com/etorresr/IoT_Python/blob/main/wia_event_1.py
+[wia_event1](https://github.com/etorresr/IoT_Python/blob/main/wia_event_1.py)
