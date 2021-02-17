@@ -21,7 +21,7 @@ Dentro de la trayectoria donde se instaló la librería se debe hacer una correc
 
 ![sol_error_wia](https://user-images.githubusercontent.com/49214324/108281319-24433b00-7145-11eb-830e-0fd6f9305b9a.png)
 
-El siguiente paso es ejecutar el programa en para enviar un mensaje a la plataforma de WIA:
+El siguiente paso es ejecutar el programa para enviar un mensaje a la plataforma de WIA:
 ```python
 from wia import Wia
 
