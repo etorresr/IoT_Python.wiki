@@ -8,11 +8,18 @@ Se empleará como entorno de visualización, un servicio gratuito en línea llam
 
 El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: https://www.python.org/
 
+![python](https://user-images.githubusercontent.com/49214324/108281317-23aaa480-7145-11eb-9ded-44c512a703f1.jpg)
+
 Después de corroborar que **Python** se encuentra debidamente configurado en su equipo, es indispensable instalar una librería para enlazar tópicos de MQTT en WIA desde nuestra computadora. En el entorno del sistema o en la terminal, se debe de escribir la siguiente instrucción:
 ```
 pip install wia
 ```
-Dentro de la trayectoria donde se instaló la librería se debe hacer una corrección a uno de los códigos. Esto se debe a que una de las variables fue nombrada como _async_ y en la versión 3 de *Python* se volvió una palabra reservada. Si le agregan un carácter al nombre de la variable o lo cambian por otro que no sea una palabra reservada en las partes que aparece ese nombre, se evitará generar errores en la ejecución del programa.
+
+![install_wia](https://user-images.githubusercontent.com/49214324/108281316-23aaa480-7145-11eb-9270-2a8ab2b8645d.png)
+
+Dentro de la trayectoria donde se instaló la librería se debe hacer una corrección a uno de los códigos. Esto se debe a que una de las variables fue nombrada como _async_ y en la versión 3 de **Python** se volvió una palabra reservada. Si le agregan un carácter al nombre de la variable o lo cambian por otro que no sea una palabra reservada en las partes que aparece ese nombre, se evitará generar errores en la ejecución del programa.
+
+![sol_error_wia](https://user-images.githubusercontent.com/49214324/108281319-24433b00-7145-11eb-830e-0fd6f9305b9a.png)
 
 El siguiente paso es ejecutar el programa en para enviar un mensaje a la plataforma de WIA:
 ```python
