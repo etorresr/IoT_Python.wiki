@@ -31,5 +31,7 @@ wia.access_token = "llave_generada_por_wia"
 wia.Event.publish(name="hello-wia", data=45)
 ``` 
 Puedes revisar los siguientes códigos para mayor referencia:
+
 https://github.com/etorresr/IoT_Python/blob/main/wia_event.py
+
 https://github.com/etorresr/IoT_Python/blob/main/wia_event_1.py
