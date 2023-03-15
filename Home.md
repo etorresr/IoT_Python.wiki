@@ -13,7 +13,7 @@ pip install pyrabase4
 ```
 El siguiente enlace documenta la [configuración de Firebase](https://github.com/etorresr/TC1004B_IoT/wiki/Firebase-configuraci%C3%B3n)
 
-La forma en la que conectamos con firebase se explica en la sección **Python y Firebase** de este wiki
+La forma en la que conectamos con firebase se explica en la sección  [Python y Firebase](https://github.com/etorresr/IoT_Python/wiki/Python-y-Firebase) de este wiki
 
 El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: [Python](https://www.python.org/)
 
