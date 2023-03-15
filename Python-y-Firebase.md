@@ -44,7 +44,7 @@ db.child("users").push(data1)
 ```
 Como se puede observar, se crea un tópico _users_ dentro del cual se tiene los campos _name_ y _job_ a los que se les agrega los elementos mostrados. El código completo está en la sección de códigos como ejem2.py
 
-#Leer todo el contenido de la base de datos
+# Leer todo el contenido de la base de datos
 
 Para poder leer un tópico y sus campos dentro de la base de datos, después de realizar la conexión con los parámetros adecuados, se emplea el método siguiente
 ```python
