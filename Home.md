@@ -11,7 +11,7 @@ Podemos emplear también el servicio de Firebase que únicamente requiere de la 
 ```python
 pip install pyrabase4
 ```
-
+El siguiente enlace documenta la [configuración de Firebase](https://github.com/etorresr/TC1004B_IoT/wiki/Firebase-configuraci%C3%B3n)
 
 El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: [Python](https://www.python.org/)
 
