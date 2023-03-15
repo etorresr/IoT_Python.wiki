@@ -6,6 +6,13 @@ Para este proyecto es importante ubicar algunos elementos de tu equipo de cómpu
 
 Se empleará como entorno de visualización, un servicio gratuito en línea llamado **WIA**. Para ello es importante que siga los pasos descritos en el siguiente enlace: [WIA configuración](https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266)
 
+Podemos emplear también el servicio de Firebase que únicamente requiere de la instalación de la librería Pyrebase4 como
+
+```python
+pip install pyrabase4
+```
+
+
 El siguiente paso es verificar que tengas instalado el programa **Python** version 3 en cualquiera de sus actualizaciones. En caso de no contar con el programa, se puede descargar de la siguiente dirección: [Python](https://www.python.org/)
 
 ![python](https://user-images.githubusercontent.com/49214324/108281317-23aaa480-7145-11eb-9ded-44c512a703f1.jpg)
